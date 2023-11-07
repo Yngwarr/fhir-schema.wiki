@@ -524,9 +524,9 @@ Invalid values:
 ```json
 ""
 
-"TWFu " - contains a space
+"TWFu "
 
-"SGVsbG8gV29ybGQ" - missing the padding character '=' at the end
+"SGVsbG8gV29ybGQ"
 ```
 
 ***
