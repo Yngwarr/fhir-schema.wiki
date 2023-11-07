@@ -306,10 +306,7 @@ Valid values:
 
 ```json
 
-"<narrative>
-    <status value="additional"/>
-    <div xmlns="http://www.w3.org/1999/xhtml">This is a simple example with only plain text</div>
-</narrative>"
+"<div xmlns="http://www.w3.org/1999/xhtml">This is a simple example with only plain text</div>"
 
 ```
 
