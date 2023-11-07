@@ -231,14 +231,65 @@ Invalid values:
 ```json
 "2012-13-42"
 ```
+
 ***
 
 ### instant
 
+[FHIR instant](https://build.fhir.org/datatypes.html#instant).
+
+Example:
+
+```json
+{ "type": "instant" }
+```
+
+Valid values:
+
+```json
+"2015-02-07T13:28:17.239+02:00"
+
+"2017-01-01T00:00:00Z"
+```
+
+Invalid values:
+
+```json
+"2015-02-07T13:28:17.239"
+
+"2015-02-07T13:28+02:00"
+```
 
 ***
 
 ### url
+
+[FHIR url](https://build.fhir.org/datatypes.html#url).
+
+Example:
+
+```json
+{ "type": "url" }
+```
+
+Valid values:
+
+```json
+
+"mailto:a@example.com"
+
+"http://example.com"
+
+"http://example.com:1337/hello?name=joe"
+
+```
+
+Invalid values:
+
+```json
+"http://example .com"
+```
+
 ***
 
 ### xhtml
