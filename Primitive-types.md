@@ -433,3 +433,166 @@ Invalid values:
 
 "C757873D-EC9A-4326-A141-556F43239520"
 ```
+
+### canonical
+
+[FHIR canonical](https://build.fhir.org/datatypes.html#canonical).
+
+Example:
+
+```json
+{ "type": "canonical" }
+```
+
+Valid values:
+
+```json
+"http://example.org/fhir/ValueSet/valueset-example"
+
+"http://example.org/fhir/ValueSet/valueset-example|1.2.3#definition"
+```
+
+Invalid values:
+
+```json
+""
+
+" "
+
+"example.org/fhir/ValueSet/valueset-example"
+
+"/fhir/ValueSet/valueset-example"
+```
+
+***
+
+### markdown
+
+[FHIR markdown](https://build.fhir.org/datatypes.html#markdown).
+
+Example:
+
+```json
+{ "type": "markdown" }
+```
+
+Valid values:
+
+```json
+"text"
+
+"**Bold Text**"
+
+"\nCode block\n"
+```
+
+Invalid values:
+
+```json
+""
+
+" "
+
+"\u0007 text"
+```
+
+***
+
+### base64Binary
+
+[FHIR base64Binary](https://build.fhir.org/datatypes.html#base64Binary).
+
+Example:
+
+```json
+{ "type": "base64Binary" }
+```
+
+Valid values:
+
+```json
+"TWFu"
+
+"SGVsbG8gV29ybGQ="
+
+"QUJDREVGRw=="
+
+```
+
+Invalid values:
+
+```json
+""
+
+"TWFu " - contains a space
+
+"SGVsbG8gV29ybGQ" - missing the padding character '=' at the end
+```
+
+***
+
+### code
+
+[FHIR code](https://build.fhir.org/datatypes.html#code).
+
+Example:
+
+```json
+{ "type": "code" }
+```
+
+Valid values:
+
+```json
+"text"
+
+"text text"
+
+```
+
+Invalid values:
+
+```json
+""
+
+" text"
+
+"text "
+
+"text  text"
+```
+
+***
+
+
+### string
+
+[FHIR string](https://build.fhir.org/datatypes.html#string).
+
+Example:
+
+```json
+{ "type": "string" }
+```
+
+Valid values:
+
+```json
+"text"
+
+"text \n text"
+
+```
+
+Invalid values:
+
+```json
+""
+
+" "
+
+"\u0007 text"
+```
+
+***
+
