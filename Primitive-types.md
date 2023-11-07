@@ -293,6 +293,32 @@ Invalid values:
 ***
 
 ### xhtml
+
+[FHIR xhtml](https://build.fhir.org/narrative.html#xhtml).
+
+Example:
+
+```json
+{ "type": "xhtml" }
+```
+
+Valid values:
+
+```json
+
+"<narrative>
+    <status value="additional"/>
+    <div xmlns="http://www.w3.org/1999/xhtml">This is a simple example with only plain text</div>
+</narrative>"
+
+```
+
+Invalid values:
+
+```json
+"http://example .com"
+```
+
 ***
 
 ### uri
