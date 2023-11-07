@@ -595,6 +595,3 @@ Invalid values:
 
 "\u0007 text"
 ```
-
-***
-
