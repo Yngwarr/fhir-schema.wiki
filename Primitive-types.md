@@ -22,6 +22,8 @@ Invalid values:
 "true"
 ```
 
+***
+
 ### integer
 
 [FHIR integer](https://build.fhir.org/datatypes.html#integer).
@@ -49,6 +51,8 @@ Invalid values:
 
 "42"
 ```
+
+***
 
 ### unsignedInt
 
@@ -78,6 +82,8 @@ Invalid values:
 9.2
 ```
 
+***
+
 ### positiveInt
 
 Same as [unsignedInt](#unsignedInt), but doesn't allow 0.
@@ -106,6 +112,8 @@ Invalid values:
 9.2
 ```
 
+***
+
 ### decimal
 
 [FHIR decimal](https://build.fhir.org/datatypes.html#decimal).
@@ -131,6 +139,8 @@ Invalid values:
 ```json
 "9.2"
 ```
+
+***
 
 ### dateTime
 
@@ -164,6 +174,8 @@ Invalid values:
 "12:00"
 ```
 
+***
+
 ### time
 
 [FHIR time](https://build.fhir.org/datatypes.html#time).
@@ -192,6 +204,8 @@ Invalid values:
 "2015-02-07T13:28:17"
 ```
 
+***
+
 ### date
 
 [FHIR date](https://build.fhir.org/datatypes.html#date).
@@ -217,19 +231,44 @@ Invalid values:
 ```json
 "2012-13-42"
 ```
+***
+
 ### instant
 
 
+***
 
 ### url
+***
+
 ### xhtml
+***
+
 ### uri
+***
+
 ### id
+***
+
 ### oid
+***
+
 ### uuid
+***
+
 ### canonical
+***
+
 ### markdown
+***
+
 ### base64binary
+***
+
 ### base64Binary
+***
+
 ### code
+***
+
 ### string
