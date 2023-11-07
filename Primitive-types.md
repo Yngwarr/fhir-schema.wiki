@@ -434,6 +434,8 @@ Invalid values:
 "C757873D-EC9A-4326-A141-556F43239520"
 ```
 
+***
+
 ### canonical
 
 [FHIR canonical](https://build.fhir.org/datatypes.html#canonical).
