@@ -306,43 +306,130 @@ Valid values:
 
 ```json
 
-"<div xmlns="http://www.w3.org/1999/xhtml">This is a simple example with only plain text</div>"
+"<div xmlns=\"http://www.w3.org/1999/xhtml\">This is a simple example with only plain text</div>"
 
 ```
 
 Invalid values:
 
 ```json
-"http://example .com"
+""
 ```
 
 ***
 
 ### uri
+
+[FHIR uri](https://build.fhir.org/datatypes.html#uri).
+
+Example:
+
+```json
+{ "type": "uri" }
+```
+
+Valid values:
+
+```json
+"ftp://ftp.example.org/file.txt"
+
+"mailto:user@example.com"
+
+"tel:+1234567890"
+```
+
+Invalid values:
+
+```json
+""
+```
+
 ***
 
 ### id
+
+[FHIR id](https://build.fhir.org/datatypes.html#id).
+
+Example:
+
+```json
+{ "type": "id" }
+```
+
+Valid values:
+
+```json
+"user-name"
+
+"HelloWorld123"
+
+"a.b.c.d.e.f.g.h.i.j.k"
+```
+
+Invalid values:
+
+```json
+""
+
+"my.email@example.net"
+
+"this-is-a-very-long-string-way-beyond-the-limit-imposed-by-fhir-spec"
+```
+
 ***
 
 ### oid
+
+[FHIR oid](https://build.fhir.org/datatypes.html#oid).
+
+Example:
+
+```json
+{ "type": "oid" }
+```
+
+Valid values:
+
+```json
+"urn:oid:1.2.3.4.5"
+```
+
+Invalid values:
+
+```json
+""
+
+"oid:1.2.3"
+
+"1.2.3"
+```
+
 ***
 
 ### uuid
-***
 
-### canonical
-***
+[FHIR uuid](https://build.fhir.org/datatypes.html#uuid).
 
-### markdown
-***
+Example:
 
-### base64binary
-***
+```json
+{ "type": "uuid" }
+```
 
-### base64Binary
-***
+Valid values:
 
-### code
-***
+```json
+"urn:uuid:c757873d-ec9a-4326-a141-556f43239520"
+```
 
-### string
+Invalid values:
+
+```json
+""
+
+"uuid:c757873d-ec9a-4326-a141-556f43239520"
+
+"c757873d-ec9a-4326-a141-556f43239520"
+
+"C757873D-EC9A-4326-A141-556F43239520"
+```
