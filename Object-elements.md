@@ -1,4 +1,4 @@
-When you want to define object with specific fields, you can use `elements` key
+When defining an object with specific fields, use the `elements` key.
 
 
 ### Example
