@@ -1,6 +1,5 @@
 When defining an object with specific fields, use the `elements` key.
 
-
 ### Example
 
 ``` yaml
@@ -11,10 +10,10 @@ elements:
 > The object defines two string fields: `family` and `given` as an array
 
 #### Valid values
-``` yaml 
+``` yaml
 family: text
 ```
-``` yaml 
+``` yaml
 family: text
 given: [text, text]
 
@@ -32,4 +31,35 @@ unknown: text
 given: [text, text]
 
 # The `myfield` entry is  invalid because it is not an allowed field within the schema
+```
+
+## Nested elements
+
+You can also nest elements into each other.
+
+### Example
+
+```yaml
+elements:
+  name: {type: string}
+  contact:
+    elements:
+      name: {type: string}
+      relation: {type: string}
+```
+
+### Valid value
+
+```yaml
+name: "John"
+contact:
+  name: "Dana"
+  relation: "wife"
+```
+
+### Invalid value
+
+```yaml
+name: "John"
+contact: "Dana"
 ```
