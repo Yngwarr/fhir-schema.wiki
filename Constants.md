@@ -2,31 +2,58 @@ There are 2 ways to declare data invariants.
 
 ## Fixed
 
-If you want a value to have the exact predefined value, you can use `"fixed"`
-option, like so:
+If you want a value to have the exact predefined value, you can use `fixed`
+option.
+
+### Example
 
 ```yaml
-system:
-  type: "hl7.fhir.r4.core#4.0.1/uri"
-  fixed: "http://terminology.hl7.org/CodeSystem/observation-category"
-code:
-  type: "hl7.fhir.r4.core#4.0.1/code"
+elements:
+  system: { type: string, fixed: foo }
 ```
 
-In this case, the following data is compliant to schema:
+#### Valid value
 
 ```yaml
-system: "http://terminology.hl7.org/CodeSystem/observation-category"
-code: "vital-signs"
+system: foo
 ```
 
-But the this is isn't:
+#### Invalid value
 
 ```yaml
-system: "http://expample.org/category"
-code: "vital-signs"
+system: not-foo
 ```
 
 ## Pattern
 
+`pattern` key behaves exactly like [ElementDefinition.pattern][fhir-pattern] in FHIR.
 
+[fhir-pattern]: https://build.fhir.org/elementdefinition-definitions.html#ElementDefinition.pattern_x_
+
+### Example
+
+```yaml
+elements:
+  coding:
+    pattern: { system: s, code: c }
+```
+
+#### Valid values
+
+```yaml
+coding: { system: s, code: c }
+
+coding: { system: s, code: c, name: some-name }
+```
+
+#### Invalid values
+
+```yaml
+coding: { code: c }
+
+# no system value
+
+coding: { system: the-system, code: c }
+
+# wrong value of system
+```
