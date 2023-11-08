@@ -1,7 +1,7 @@
 When you define `elements`, you describe an object where each element represents a key in the data that’s being validated.
 
 
-### Example:
+### Example
 
 ``` yaml
 elements:
