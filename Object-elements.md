@@ -1,4 +1,4 @@
-When you define `elements`, you describe an object where each element represents a key in the data that’s being validated.
+When you want to define object with specific fields, you can use `elements` key
 
 
 ### Example
