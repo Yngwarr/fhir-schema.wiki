@@ -1,4 +1,4 @@
-The `required` describes the elements that are mandatory
+The `required` keyword describes the elements that are mandatory
 
 ### Example
 
