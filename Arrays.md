@@ -31,26 +31,28 @@ You can set minimal and maximal amount of elements in the array using `min` and
 ### Example
 
 ```yaml
-array: true
-type: string
-min: 2
-max: 4
+elements:
+  given:
+    array: true
+    type: string
+    min: 2
+    max: 4
 ```
 
 #### Valid values
 
 ```yaml
-["a", "b"]
+given: ["a", "b"]
 
-["a", "b", "c"]
+given: ["a", "b", "c"]
 
-["a", "b", "c", "d"]
+given: ["a", "b", "c", "d"]
 ```
 
 #### Invalid values
 
 ```yaml
-["a"]
+given: ["a"]
 
-["a", "b", "c", "d", "e"]
+given: ["a", "b", "c", "d", "e"]
 ```
